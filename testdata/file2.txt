@@ -1,0 +1,2 @@
+Trie is a great data structure.
+world knowledge is power
